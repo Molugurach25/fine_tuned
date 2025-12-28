@@ -1,0 +1,18 @@
+[project]
+name = "rag-finetune-project"
+version = "0.1.0"
+description = "A zero-cost RAG fine-tuning pipeline using Gemini"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "llama-index",
+    "llama-index-embeddings-google-genai",  # Corrected package name
+    "llama-index-llms-google-genai>=0.8.0", # Current 2025 version
+    "google-genai>=1.0.0",                 # Explicit SDK for v1beta support
+    "llama-index-finetuning",
+    "chainlit",
+    "python-dotenv",
+    "pillow>=10.2.0",
+    "llama-index-readers-file>=0.5.6",
+    "pymupdf>=1.26.7",
+]
